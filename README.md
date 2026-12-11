@@ -92,4 +92,7 @@ This project is not affiliated with or endorsed by Nintendo or Monolith Soft.
 
 ## License
 
-Source code and documentation in this repository are licensed under the Apache License 2.0. Redistributed versions and derivative works must preserve the license and `NOTICE.md` attribution.
+The original XCDE QoL Patch source code is dual-licensed under `Apache-2.0 OR MIT`, at your option.
+Documentation is licensed under `Apache-2.0` only. Third-party code, including exlaunch, retains its own license.
+
+See [LICENSE.md](LICENSE.md) for the full terms and [NOTICE.md](NOTICE.md) for attribution.
